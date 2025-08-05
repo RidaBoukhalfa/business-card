@@ -1,0 +1,79 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5; /* soft light gray-blue background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main container */
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #0D1117; /* elegant medium blue */
+    padding: 4vh 4vw;
+    border-radius: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+    text-align: center;
+    width: clamp(250px, 85vw, 320px);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* Logo */
+.logo {
+    width: clamp(80px, 20vw, 120px);
+    height: auto;
+    border-radius: 50%;
+    border: 2px solid #fbbf24; /* match background */
+    margin-bottom: 2vh;
+}
+
+/* Buttons wrapper */
+.btn-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Buttons */
+.btn {
+    background-color: #1F6feb;
+    color: white;
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    margin: 1vh 0;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #388bfd;
+    color: #ffffff;
+}
+
+/* Text */
+.title {
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    margin: 2vh 0 1vh 0;
+    color: #c9d1d9;
+}
+
+.desc {
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    margin-top: 0;
+    margin-bottom: 3vh;
+    color: #c9d1d9;
+}
