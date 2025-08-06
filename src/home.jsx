@@ -1,4 +1,12 @@
 import logo from './logo_rida.jpg';
+import git from './icons_for_links/github.png';
+import linkedIn from './icons_for_links/linkedin.png';
+import email from './icons_for_links/email.png';
+import facebook from './icons_for_links/facebook.png';
+import instagram from './icons_for_links/instagram.png';
+import whatsApp from './icons_for_links/whatsapp.png';
+import telegram from './icons_for_links/telegram.png';
+
 import './home.css'
 
 function Home() {
@@ -31,13 +39,36 @@ function Home() {
             <hr style={{ width: '60%', border: '0.5px solid #FBBF24', margin: '0 auto 10px' }} />
             <p className='desc'>Software & Artificial Intelligence & Data Analysis Engineer.</p>
             <div className='btn-links'>
-                <button className='btn' onClick={openEmail}>Email</button>
-                <button className='btn' onClick={openGitHub}>GitHub</button>
-                <button className='btn' onClick={openLinkedIn}>LinkedIn</button>
-                <button className='btn' onClick={openInstagram}>Instagram</button>
-                <button className='btn' onClick={openFacebook}>Facebook</button>
-                <button className='btn' onClick={openWhatsApp}>WhatsApp</button>
-                <button className='btn' onClick={openTelegram}>Telegram</button>
+                {/* <button className='btn'>Business Card</button>
+                <button className='btn'>CV</button> */}
+                <button className='btn' onClick={openEmail}>
+                    <img src={email} alt="Email Icon" className='icon' />
+                    Email
+                </button>
+                <button className='btn' onClick={openGitHub}>
+                    <img src={git} alt="GitHub Icon" className='icon' />
+                    GitHub
+                </button>
+                <button className='btn' onClick={openLinkedIn}>
+                    <img src={linkedIn} alt="LinkedIn Icon" className='icon' />
+                    LinkedIn
+                </button>
+                <button className='btn' onClick={openInstagram}>
+                    <img src={instagram} alt="Instagram Icon" className='icon' />
+                    Instagram
+                </button>
+                <button className='btn' onClick={openFacebook}>
+                    <img src={facebook} alt="Facebook Icon" className='icon' />
+                    Facebook
+                </button>
+                <button className='btn' onClick={openWhatsApp}>
+                    <img src={whatsApp} alt="WhatsApp Icon" className='icon' />
+                    WhatsApp
+                </button>
+                <button className='btn' onClick={openTelegram}>
+                    <img src={telegram} alt="Telegram Icon" className='icon' />
+                    Telegram
+                </button>
             </div>
 
         </div>
